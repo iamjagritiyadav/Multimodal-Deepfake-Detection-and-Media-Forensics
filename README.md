@@ -45,8 +45,6 @@ An explainability layer generates visual heatmaps, suspicious segment timelines 
 
 The research focuses on cross-dataset generalization, false-positive reduction, missing-modality handling and practical inference efficiency.
 
-> Project status: System architecture and MVP design are documented. Model integration, implementation and experimental validation remain to be completed.
-
 **Keywords:** Multimodal Learning, Deepfake Detection, Media Forensics, Synthetic Speech, Explainable AI, Computer Vision, Model Generalization.
 
 ---
