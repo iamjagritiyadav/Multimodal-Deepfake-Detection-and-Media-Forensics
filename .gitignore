@@ -10,3 +10,7 @@ __pycache__/
 *.onnx
 data/raw/
 data/processed/
+
+*.safetensors
+artifacts/visual_artifacts/
+artifacts/audio_artifacts/
