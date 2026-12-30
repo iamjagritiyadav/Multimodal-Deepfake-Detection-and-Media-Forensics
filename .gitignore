@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+*.log
+*.pt
+*.pth
+*.ckpt
+*.onnx
+data/raw/
+data/processed/
+
+*.safetensors
+artifacts/visual_artifacts/
+artifacts/audio_artifacts/

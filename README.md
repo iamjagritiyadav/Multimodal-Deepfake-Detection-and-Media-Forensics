@@ -16,7 +16,7 @@
 
 ![Domain](https://img.shields.io/badge/Domain-Multimodal%20AI-blue)
 ![Research](https://img.shields.io/badge/Research-Digital%20Forensics-purple)
-![Status](https://img.shields.io/badge/Status-MVP%20Design-orange)
+![Status](https://img.shields.io/badge/Status-Implementation%20%7C%20Training%20Pending-orange)
 
 **Designed by Jagriti Yadav**
 
@@ -28,6 +28,27 @@
 [Evaluation](#13-experimental-methodology)
 
 </div>
+
+---
+
+## Development update — training and application MVP
+
+The implementation branch now contains a Streamlit upload interface, media validation, a visual EfficientNet-B0 training notebook, an audio Wav2Vec2 training notebook, checkpoint-backed inference adapters, an exploratory score-fusion function and JSON reporting. The 12 unit tests covering media intake and fusion passed locally. GPU training and trained-checkpoint inference have not yet been run. No measured accuracy is claimed.
+
+- [Training instructions](TRAINING.md)
+- [Visual baseline notebook](notebooks/visual_baseline.ipynb)
+- [Audio baseline notebook](notebooks/audio_baseline.ipynb)
+- [Model artifact layout](artifacts/README.md)
+
+Quick start:
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q
+python -m streamlit run app/dashboard.py
+```
+
+Install FFmpeg separately. The application explicitly reports missing checkpoints; it will never fabricate predictions. The initial DFDC labelled sample is used for fast visual training instead of the originally proposed FaceForensics++ dataset, with cross-dataset evaluation still planned. ASVspoof LA is used for the audio pilot. Learned fusion requires aligned paired audiovisual data.
 
 ---
 
@@ -906,7 +927,9 @@ flowchart LR
 
 - [x] System architecture and project documentation
 - [ ] Dataset and checkpoint verification
-- [ ] Media ingestion pipeline
+- [x] Media ingestion pipeline
+- [x] Visual and audio Kaggle training notebooks
+- [x] Checkpoint-backed inference adapters (training pending)
 - [ ] Visual detection baseline
 - [ ] Audio detection baseline
 - [ ] Score calibration
