@@ -36,7 +36,7 @@ def test_valid_wav(tmp_path: Path):
         writer.setnchannels(1)
         writer.setsampwidth(2)
         writer.setframerate(16000)
-        writer.writeframes(b"\\x00" * 32000)
+        writer.writeframes(bytes(32000))
     result = inspect_media(path)
     assert result.modality == "audio"
     assert result.metadata["duration_seconds"] == 1.0
