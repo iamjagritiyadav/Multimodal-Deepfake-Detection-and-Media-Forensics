@@ -1,0 +1,3 @@
+Pillow>=10.4,<13
+streamlit>=1.40,<2
+pytest>=8,<10
